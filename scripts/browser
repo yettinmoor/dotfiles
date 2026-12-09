@@ -2,4 +2,4 @@
 set -x
 url="$(catecho "$@" | urlparse)"
 [ -z "$url" ] && exit 1
-setsid qutebrowser --target window "$url" &
+setsid qutebrowser "$url" --target window &

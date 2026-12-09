@@ -57,6 +57,7 @@ config.bind('gh', 'cmd-set-text -s :help -t')
 config.bind('u', 'scroll-page 0 -0.5')
 config.bind('d', 'scroll-page 0 0.5')
 config.bind('cf', 'fake-key f')
+config.bind('cc', 'fake-key c')
 config.bind('gH', 'spawn -u his')
 config.bind('<alt-v>', 'cmd-set-text --append -- {clipboard}', mode='command')
 
