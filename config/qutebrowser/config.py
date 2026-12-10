@@ -29,8 +29,8 @@ config.bind('<ctrl-e>', 'config-edit')
 config.bind('<ctrl-r>', 'config-source')
 
 # basic settings
-config.set('fonts.default_size', '20pt' if is_big_monitor else '12pt')
-config.set('zoom.default', '150%' if is_big_monitor else '100%')
+config.set('fonts.default_size', '16pt' if is_big_monitor else '12pt')
+config.set('zoom.default', '125%' if is_big_monitor else '100%')
 config.set('url.default_page', os.getenv('HOMEPAGE'))
 config.set('content.netrc_file', CONFIG + '/netrc')
 config.set('content.notifications.enabled', False)
