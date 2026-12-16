@@ -52,7 +52,8 @@ config.set('fonts.web.family.serif', 'serif')
 
 
 # basic rebinds
-config.bind('<tab>', 'nop')
+config.bind('<tab>', 'tab-next')
+# config.bind('<ctrl-tab>', 'tab-next')
 config.bind('gh', 'cmd-set-text -s :help -t')
 config.bind('u', 'scroll-page 0 -0.5')
 config.bind('d', 'scroll-page 0 0.5')
@@ -72,6 +73,7 @@ config.bind('<ctrl-b>', 'config-cycle -t statusbar.show in-mode always')
 
 # tabs
 config.set('tabs.show', 'multiple')
+config.set('statusbar.show', 'in-mode')
 config.bind('gw', 'tab-give')
 config.bind('x', 'tab-close')
 config.bind('X', 'undo')
