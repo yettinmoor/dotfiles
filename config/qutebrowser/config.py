@@ -53,7 +53,8 @@ config.set('fonts.web.family.serif', 'serif')
 
 # basic rebinds
 config.bind('<tab>', 'tab-next')
-# config.bind('<ctrl-tab>', 'tab-next')
+config.bind('<ctrl-tab>', 'tab-next')
+config.bind('<shift-tab>', 'tab-prev')
 config.bind('gh', 'cmd-set-text -s :help -t')
 config.bind('u', 'scroll-page 0 -0.5')
 config.bind('d', 'scroll-page 0 0.5')
