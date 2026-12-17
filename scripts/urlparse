@@ -4,6 +4,8 @@ read -r -a terms <<<"$(catecho "$@")"
 
 [ -z "${terms[0]}" ] && exit 1
 
+[ -f "${terms[*]}" ] && echo "${terms[*]}" && exit 0
+
 # If $1 is URL or file, just open it
 echo "${terms[0]}" | grep -E '^https?://.*$' && exit
 echo "${terms[0]}" | grep -E '^(www\.)?[-a-zA-Z0-9@:%._\+~#=]+\.[a-zA-Z0-9]+.*$' && exit
