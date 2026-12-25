@@ -8,7 +8,8 @@ push | pull)
     ;;
 *)
     echo "$(basename "$0") [push|pull] [dir]?"
-    exit 1
+    echo "\$MATE=$MATE"
+    exit
     ;;
 esac
 
