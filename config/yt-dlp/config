@@ -1,10 +1,9 @@
 -i
--f "bestvideo[height<=1080]+bestaudio/best"
+-f "bestvideo[height<=1080][fps<=60]+bestaudio/best"
 -o "%(title)s.%(ext)s"
 
 --add-metadata
 
-# --sub-lang en,ja
 --sub-lang all
 --embed-subs
 
